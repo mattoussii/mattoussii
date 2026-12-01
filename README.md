@@ -1,16 +1,60 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mattoussii/mattoussii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/banner.svg" width="100%" alt="Aymen Mattoussi — Data Science and AI Engineering Student" />
 
-Here are some ideas to get you started:
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mattoussii.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aymen-mattoussi-91383a23b/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Open to engineering internships and junior opportunities in AI, ML and software engineering.**
+
+</div>
+
+## About me
+
+I'm a Data Science & AI Engineering student at TEK-UP University, with a bachelor's degree in Software Engineering & Information Systems and nearly two years of enterprise application support experience.
+
+My focus is building intelligent software that connects machine learning, data and practical business needs. I'm particularly interested in LLMs, retrieval-augmented generation (RAG), document intelligence and computer vision.
+
+## Selected engineering projects
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| Intelligent Document Processing & OCR | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
+| RAG Educational Assistant | Python · Ollama · Hugging Face · RAG | Designed |
+| [SmartBudgetAI](https://github.com/mattoussii/SmartBudgetAI) | Python · Django · Machine Learning | In progress |
+| AI-Based Signature Verification | YOLO · Siamese CNN · Python | Developed |
+| ML-Powered Library Management | C# · .NET · ML.NET | In progress |
+| Business Intelligence & Data Warehouse | SQL · ETL · pygrametl · Power BI | Implemented |
+
+Explore project descriptions and workflows on my [engineering portfolio](https://mattoussii.github.io). Not all project source code is publicly available.
+
+## Technical stack
+
+**AI & Machine Learning**
+
+![Python](https://img.shields.io/badge/Python-0D9488?style=flat-square) ![LLMs](https://img.shields.io/badge/LLMs-0D9488?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-0D9488?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-0D9488?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0D9488?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-0D9488?style=flat-square) ![Qwen-VL](https://img.shields.io/badge/Qwen--VL-0D9488?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-0D9488?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-0D9488?style=flat-square) ![YOLO](https://img.shields.io/badge/YOLO-0D9488?style=flat-square) ![ML.NET](https://img.shields.io/badge/ML.NET-0D9488?style=flat-square)
+
+**Software Engineering**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-164E63?style=flat-square) ![Django](https://img.shields.io/badge/Django-164E63?style=flat-square) ![C#](https://img.shields.io/badge/C%23-164E63?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-164E63?style=flat-square) ![Java](https://img.shields.io/badge/Java-164E63?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-164E63?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST%20APIs-164E63?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-164E63?style=flat-square) ![Angular](https://img.shields.io/badge/Angular-164E63?style=flat-square) ![Flutter](https://img.shields.io/badge/Flutter-164E63?style=flat-square)
+
+**Data Engineering & Analytics**
+
+![SQL](https://img.shields.io/badge/SQL-25637A?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-25637A?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-25637A?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-25637A?style=flat-square) ![ETL](https://img.shields.io/badge/ETL-25637A?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-25637A?style=flat-square) ![Data Warehousing](https://img.shields.io/badge/Data%20Warehousing-25637A?style=flat-square)
+
+**DevOps & Tools**
+
+![Git](https://img.shields.io/badge/Git-334155?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square) ![Jenkins](https://img.shields.io/badge/Jenkins-334155?style=flat-square) ![CI/CD](https://img.shields.io/badge/CI%2FCD-334155?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square) ![Nginx](https://img.shields.io/badge/Nginx-334155?style=flat-square) ![Prometheus](https://img.shields.io/badge/Prometheus-334155?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-334155?style=flat-square)
+
+## Experience & education
+
+- **TEK-UP University** — Engineering cycle, Data Science & Artificial Intelligence (2025–Present)
+- **Ulysse Hyper Distribution** — IT & Application Support Technician (2023–2025); enterprise application troubleshooting and data anomaly analysis across a retail environment covering 108+ sites.
+- **ISLAIB** — National bachelor's degree, Software Engineering & Information Systems (2020–2023).
+- **Progress Engineering** — Mobile development internships in Flutter and Ionic (2022–2023).
+
+## Let's connect
+
+I'm interested in applied AI, generative AI, machine learning engineering and intelligent software development opportunities.
+
+Visit my [portfolio](https://mattoussii.github.io) for my CVs and project details, or connect on [LinkedIn](https://www.linkedin.com/in/aymen-mattoussi-91383a23b/).
