@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Aymen Mattoussi — Data Science and AI Engineering Student" />
+<img src="assets/banner.svg" width="100%" alt="Aymen Mattoussi — Applied Data Science and AI" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mattoussii.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aymen-mattoussi-91383a23b/)
 
-**Open to engineering internships and junior opportunities in AI, ML and software engineering.**
+**Open to full-time roles in applied AI, data science and data engineering.**
 
 </div>
 
 ## About me
 
-I'm a Data Science & AI Engineering student at TEK-UP University, with a bachelor's degree in Software Engineering & Information Systems and nearly two years of enterprise application support experience.
+I build applied AI and data projects with Python and SQL. I bring nearly two years of enterprise application support experience at UHD–Carrefour, where I diagnosed SAP and point-of-sale incidents and investigated data anomalies across a retail network covering 108+ sites.
 
-My focus is building intelligent software that connects machine learning, data and practical business needs. I'm particularly interested in LLMs, retrieval-augmented generation (RAG), document intelligence and computer vision.
+My projects include financial document extraction with Qwen-VL and FastAPI, a study assistant using retrieval-augmented generation (RAG), and an ETL pipeline for Power BI reporting.
 
 ## Selected engineering projects
 
@@ -48,13 +48,11 @@ Explore project descriptions and workflows on my [engineering portfolio](https:/
 
 ## Experience & education
 
-- **TEK-UP University** — Engineering cycle, Data Science & Artificial Intelligence (2025–Present)
-- **Ulysse Hyper Distribution** — IT & Application Support Technician (2023–2025); enterprise application troubleshooting and data anomaly analysis across a retail environment covering 108+ sites.
+- **Ulysse Hyper Distribution (UHD–Carrefour)** — IT & Application Support Technician (2023–2025). Investigated SAP, point-of-sale and data issues across a retail network covering 108+ sites.
+- **TEK-UP University** — Engineering cycle, Data Science & Artificial Intelligence (2025–Present).
 - **ISLAIB** — National bachelor's degree, Software Engineering & Information Systems (2020–2023).
 - **Progress Engineering** — Mobile development internships in Flutter and Ionic (2022–2023).
 
 ## Let's connect
-
-I'm interested in applied AI, generative AI, machine learning engineering and intelligent software development opportunities.
 
 Visit my [portfolio](https://mattoussii.github.io) for my CVs and project details, or connect on [LinkedIn](https://www.linkedin.com/in/aymen-mattoussi-91383a23b/).
