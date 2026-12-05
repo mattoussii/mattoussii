@@ -19,7 +19,7 @@ I built EduGuide, a study assistant that retrieves passages from course document
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [EduGuide — RAG Study Assistant](https://github.com/mattoussii/EduGuide) | React · FastAPI · SQLite · Sentence Transformers · Ollama | Prototype · Source available |
+| [EduGuide — RAG Study Assistant](https://github.com/mattoussii/EduGuide) | React · FastAPI · SQLite · Sentence Transformers · Ollama | Completed · Runs locally |
 | [SmartBudgetAI](https://github.com/mattoussii/SmartBudgetAI) | Python · Django · Financial analytics · Moving-average forecast preview | In development |
 | [Intelligent Document Processing & OCR](https://mattoussii.github.io/#project-document-processing) | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
 | [AI-Based Signature Verification](https://mattoussii.github.io/#project-signature-verification) | YOLO · Siamese CNN · Python | Developed |
