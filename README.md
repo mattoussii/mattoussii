@@ -19,8 +19,9 @@ I built EduGuide, a study assistant that retrieves passages from course document
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [EduGuide — RAG Study Assistant](https://github.com/mattoussii/EduGuide) | React · FastAPI · SQLite · Sentence Transformers · Ollama | Completed · Runs locally |
-| [SmartBudgetAI](https://github.com/mattoussii/SmartBudgetAI) | Python · Django · Financial analytics · Moving-average forecast preview | In development |
+| <a href="https://github.com/mattoussii/EduGuide"><img src="https://raw.githubusercontent.com/mattoussii/EduGuide/main/docs/logo.png" alt="" height="46"><br>EduGuide — RAG Study Assistant</a> | React · FastAPI · SQLite · Sentence Transformers · Ollama | Completed · Runs locally |
+| <a href="https://github.com/mattoussii/SmartBudgetAI"><img src="https://raw.githubusercontent.com/mattoussii/SmartBudgetAI/main/docs/screenshots/logo.webp" alt="" height="46"><br>SmartBudgetAI</a> | Python · Django · Financial analytics · Moving-average forecast preview | In development |
+| <a href="https://github.com/mattoussii/hive_git"><img src="https://raw.githubusercontent.com/mattoussii/hive_git/master/docs/logo.png" alt="" height="46"><br>Hive — Beekeeping Management</a> | Flutter · Dart · Hive mapping · Inspection history | Capstone project |
 | [Intelligent Document Processing & OCR](https://mattoussii.github.io/#project-document-processing) | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
 | [AI-Based Signature Verification](https://mattoussii.github.io/#project-signature-verification) | YOLO · Siamese CNN · Python | Developed |
 | [ML-Powered Library Management](https://mattoussii.github.io/#project-library-management) | C# · .NET · ML.NET | In progress |
