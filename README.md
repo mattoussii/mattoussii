@@ -13,20 +13,22 @@
 
 I build applied AI and data projects with Python and SQL. I bring nearly two years of enterprise application support experience at UHD–Carrefour, where I diagnosed SAP and point-of-sale incidents and investigated data anomalies across a retail network covering 108+ sites.
 
-My projects include financial document extraction with Qwen-VL and FastAPI, a study assistant using retrieval-augmented generation (RAG), and an ETL pipeline for Power BI reporting.
+I built EduGuide, a study assistant that retrieves passages from course documents and generates answers with Ollama. My other projects include SmartBudgetAI, a Django personal finance app with a moving-average forecast in its development preview, and a Python/SQL ETL pipeline for Power BI reporting.
 
 ## Selected engineering projects
 
 | Project | Focus | Status |
 | --- | --- | --- |
+| [EduGuide — RAG Study Assistant](https://github.com/mattoussii/EduGuide) | React · FastAPI · SQLite · Sentence Transformers · Ollama | Prototype · Source available |
+| [SmartBudgetAI](https://github.com/mattoussii/SmartBudgetAI) | Python · Django · Financial analytics · Moving-average forecast preview | In development |
 | [Intelligent Document Processing & OCR](https://mattoussii.github.io/#project-document-processing) | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
-| [RAG Educational Assistant](https://github.com/mattoussii/EduGuide) | Python · Ollama · Hugging Face · RAG | Designed |
-| [SmartBudgetAI](https://github.com/mattoussii/SmartBudgetAI) | Python · Django · Machine Learning | In progress |
 | [AI-Based Signature Verification](https://mattoussii.github.io/#project-signature-verification) | YOLO · Siamese CNN · Python | Developed |
 | [ML-Powered Library Management](https://mattoussii.github.io/#project-library-management) | C# · .NET · ML.NET | In progress |
 | [Business Intelligence & Data Warehouse](https://mattoussii.github.io/#project-data-warehouse) | SQL · ETL · pygrametl · Power BI | Implemented |
 
-Explore project descriptions and workflows on my [engineering portfolio](https://mattoussii.github.io). Not all project source code is publicly available.
+[EduGuide setup and screenshots](https://github.com/mattoussii/EduGuide#run-locally) · [SmartBudgetAI screenshots](https://github.com/mattoussii/SmartBudgetAI#screenshots) · [SmartBudgetAI illustrated report (PDF)](https://github.com/mattoussii/SmartBudgetAI/blob/main/docs/SmartBudgetAI_Project_Report_Illustrated.pdf)
+
+Explore all project write-ups on my [engineering portfolio](https://mattoussii.github.io/#projects).
 
 ## Technical stack
 
