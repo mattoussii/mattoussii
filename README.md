@@ -19,12 +19,12 @@ My projects include financial document extraction with Qwen-VL and FastAPI, a st
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| Intelligent Document Processing & OCR | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
-| RAG Educational Assistant | Python · Ollama · Hugging Face · RAG | Designed |
+| [Intelligent Document Processing & OCR](https://mattoussii.github.io/#project-document-processing) | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
+| [RAG Educational Assistant](https://github.com/mattoussii/EduGuide) | Python · Ollama · Hugging Face · RAG | Designed |
 | [SmartBudgetAI](https://github.com/mattoussii/SmartBudgetAI) | Python · Django · Machine Learning | In progress |
-| AI-Based Signature Verification | YOLO · Siamese CNN · Python | Developed |
-| ML-Powered Library Management | C# · .NET · ML.NET | In progress |
-| Business Intelligence & Data Warehouse | SQL · ETL · pygrametl · Power BI | Implemented |
+| [AI-Based Signature Verification](https://mattoussii.github.io/#project-signature-verification) | YOLO · Siamese CNN · Python | Developed |
+| [ML-Powered Library Management](https://mattoussii.github.io/#project-library-management) | C# · .NET · ML.NET | In progress |
+| [Business Intelligence & Data Warehouse](https://mattoussii.github.io/#project-data-warehouse) | SQL · ETL · pygrametl · Power BI | Implemented |
 
 Explore project descriptions and workflows on my [engineering portfolio](https://mattoussii.github.io). Not all project source code is publicly available.
 
