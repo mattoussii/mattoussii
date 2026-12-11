@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Aymen Mattoussi — Applied Data Science and AI" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mattoussii.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aymen-mattoussi-portfolio.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aymen-mattoussi-91383a23b/)
 
 **Open to full-time roles in applied AI, data science and data engineering.**
@@ -22,14 +22,14 @@ I built EduGuide, a study assistant that retrieves passages from course document
 | <a href="https://github.com/mattoussii/EduGuide"><img src="https://raw.githubusercontent.com/mattoussii/EduGuide/main/docs/logo.png" alt="" height="46"><br>EduGuide — RAG Study Assistant</a> | React · FastAPI · SQLite · Sentence Transformers · Ollama | Completed · Runs locally |
 | <a href="https://github.com/mattoussii/SmartBudgetAI"><img src="https://raw.githubusercontent.com/mattoussii/SmartBudgetAI/main/docs/screenshots/logo.webp" alt="" height="46"><br>SmartBudgetAI</a> | Python · Django · Financial analytics · Moving-average forecast preview | In development |
 | <a href="https://github.com/mattoussii/hive_git"><img src="https://raw.githubusercontent.com/mattoussii/hive_git/master/docs/logo.png" alt="" height="46"><br>Hive — Beekeeping Management</a> | Flutter · Dart · Hive mapping · Inspection history | Capstone project |
-| [Intelligent Document Processing & OCR](https://mattoussii.github.io/#project-document-processing) | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
-| [AI-Based Signature Verification](https://mattoussii.github.io/#project-signature-verification) | YOLO · Siamese CNN · Python | Developed |
-| [ML-Powered Library Management](https://mattoussii.github.io/#project-library-management) | C# · .NET · ML.NET | In progress |
-| [Business Intelligence & Data Warehouse](https://mattoussii.github.io/#project-data-warehouse) | SQL · ETL · pygrametl · Power BI | Implemented |
+| [Intelligent Document Processing & OCR](https://aymen-mattoussi-portfolio.pages.dev/#project-document-processing) | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
+| [AI-Based Signature Verification](https://aymen-mattoussi-portfolio.pages.dev/#project-signature-verification) | YOLO · Siamese CNN · Python | Developed |
+| [ML-Powered Library Management](https://aymen-mattoussi-portfolio.pages.dev/#project-library-management) | C# · .NET · ML.NET | In progress |
+| [Business Intelligence & Data Warehouse](https://aymen-mattoussi-portfolio.pages.dev/#project-data-warehouse) | SQL · ETL · pygrametl · Power BI | Implemented |
 
 [EduGuide setup and screenshots](https://github.com/mattoussii/EduGuide#run-locally) · [SmartBudgetAI screenshots](https://github.com/mattoussii/SmartBudgetAI#screenshots) · [SmartBudgetAI illustrated report (PDF)](https://github.com/mattoussii/SmartBudgetAI/blob/main/docs/SmartBudgetAI_Project_Report_Illustrated.pdf)
 
-Explore all project write-ups on my [engineering portfolio](https://mattoussii.github.io/#projects).
+Explore all project write-ups on my [engineering portfolio](https://aymen-mattoussi-portfolio.pages.dev/#projects).
 
 ## Technical stack
 
@@ -58,4 +58,4 @@ Explore all project write-ups on my [engineering portfolio](https://mattoussii.g
 
 ## Let's connect
 
-Visit my [portfolio](https://mattoussii.github.io) for my CVs and project details, or connect on [LinkedIn](https://www.linkedin.com/in/aymen-mattoussi-91383a23b/).
+Visit my [portfolio](https://aymen-mattoussi-portfolio.pages.dev) for my CVs and project details, or connect on [LinkedIn](https://www.linkedin.com/in/aymen-mattoussi-91383a23b/).
