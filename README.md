@@ -13,14 +13,14 @@
 
 I build applied AI and data projects with Python and SQL. I bring nearly two years of enterprise application support experience at UHD–Carrefour, where I diagnosed SAP and point-of-sale incidents and investigated data anomalies across a retail network covering 108+ sites.
 
-I built EduGuide, a study assistant that retrieves passages from course documents and generates answers with Ollama. My other projects include SmartBudgetAI, a Django personal finance app with a moving-average forecast in its development preview, and a Python/SQL ETL pipeline for Power BI reporting.
+I built EduGuide, a study assistant that retrieves passages from course documents and generates answers with Ollama. My other projects include SmartBudgetAI, a Django app that forecasts monthly income and expenses and flags categories likely to exceed their budgets, and a Python/SQL ETL pipeline for Power BI reporting.
 
 ## Selected engineering projects
 
 | Project | Focus | Status |
 | --- | --- | --- |
 | <a href="https://github.com/mattoussii/EduGuide"><img src="https://raw.githubusercontent.com/mattoussii/EduGuide/main/docs/logo.png" alt="" height="46"><br>EduGuide — RAG Study Assistant</a> | React · FastAPI · SQLite · Sentence Transformers · Ollama | Completed · Runs locally |
-| <a href="https://github.com/mattoussii/SmartBudgetAI"><img src="https://raw.githubusercontent.com/mattoussii/SmartBudgetAI/main/docs/screenshots/logo.webp" alt="" height="46"><br>SmartBudgetAI</a> | Python · Django · Financial analytics · Moving-average forecast preview | In development |
+| <a href="https://github.com/mattoussii/SmartBudgetAI"><img src="https://raw.githubusercontent.com/mattoussii/SmartBudgetAI/main/docs/screenshots/logo.webp" alt="" height="46"><br>SmartBudgetAI</a> | Python · Django · scikit-learn · Budget tracking and cash flow forecasting | Completed · Runs locally |
 | <a href="https://github.com/mattoussii/hive_git"><img src="https://raw.githubusercontent.com/mattoussii/hive_git/master/docs/logo.png" alt="" height="46"><br>Hive — Beekeeping Management</a> | Flutter · Dart · Hive mapping · Inspection history | Capstone project |
 | [Intelligent Document Processing & OCR](https://aymen-mattoussi-portfolio.pages.dev/#project-document-processing) | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
 | [AI-Based Signature Verification](https://aymen-mattoussi-portfolio.pages.dev/#project-signature-verification) | YOLO · Siamese CNN · Python | Developed |
