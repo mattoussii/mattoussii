@@ -19,9 +19,9 @@ I built EduGuide, a study assistant that retrieves passages from course document
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| <a href="https://github.com/mattoussii/EduGuide"><img src="https://raw.githubusercontent.com/mattoussii/EduGuide/main/docs/logo.png" alt="" height="46"><br>EduGuide — RAG Study Assistant</a> | React · FastAPI · SQLite · Sentence Transformers · Ollama | Completed · Runs locally |
-| <a href="https://github.com/mattoussii/SmartBudgetAI"><img src="https://raw.githubusercontent.com/mattoussii/SmartBudgetAI/main/docs/screenshots/logo.webp" alt="" height="46"><br>SmartBudgetAI</a> | Python · Django · scikit-learn · Budget tracking and cash flow forecasting | Completed · Runs locally |
-| <a href="https://github.com/mattoussii/hive_git"><img src="https://raw.githubusercontent.com/mattoussii/hive_git/master/docs/logo.png" alt="" height="46"><br>Hive — Beekeeping Management</a> | Flutter · Dart · Hive mapping · Inspection history | Capstone project |
+| <a href="https://github.com/mattoussii/EduGuide"><img src="https://raw.githubusercontent.com/mattoussii/EduGuide/main/docs/app-icon.png" alt="" height="46"><br>EduGuide — RAG Study Assistant</a> | React · FastAPI · SQLite · Sentence Transformers · Ollama | Completed · Runs locally |
+| <a href="https://github.com/mattoussii/SmartBudgetAI"><img src="https://raw.githubusercontent.com/mattoussii/SmartBudgetAI/main/docs/app-icon.png" alt="" height="46"><br>SmartBudgetAI</a> | Python · Django · scikit-learn · Budget tracking and cash flow forecasting | Completed · Runs locally |
+| <a href="https://github.com/mattoussii/hive_git"><img src="https://raw.githubusercontent.com/mattoussii/hive_git/master/docs/app-icon.png" alt="" height="46"><br>Hive — Beekeeping Management</a> | Flutter · Dart · Hive mapping · Inspection history | Capstone project |
 | [Intelligent Document Processing & OCR](https://aymen-mattoussi-portfolio.pages.dev/#project-document-processing) | Python · Qwen-VL · FastAPI · PostgreSQL | Developed |
 | [AI-Based Signature Verification](https://aymen-mattoussi-portfolio.pages.dev/#project-signature-verification) | YOLO · Siamese CNN · Python | Developed |
 | [ML-Powered Library Management](https://aymen-mattoussi-portfolio.pages.dev/#project-library-management) | C# · .NET · ML.NET | In progress |
